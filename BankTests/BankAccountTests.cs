@@ -4,6 +4,7 @@ using System;
 
 namespace BankTests
 {
+    // Практическая работа 9, вариант 2
     [TestClass]
     public class BankAccountTests
     {
