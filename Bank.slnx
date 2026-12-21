@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Bank/Bank.csproj" />
+  <Project Path="BankTests/BankTests.csproj" />
+  <Project Path="FunctionVariant2/FunctionVariant2.csproj" />
+  <Project Path="FunctionVariant2Tests/FunctionVariant2Tests.csproj" />
+</Solution>
