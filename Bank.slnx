@@ -3,4 +3,5 @@
   <Project Path="BankTests/BankTests.csproj" />
   <Project Path="FunctionVariant2/FunctionVariant2.csproj" />
   <Project Path="FunctionVariant2Tests/FunctionVariant2Tests.csproj" />
+  <Project Path="Practice9/Practice9.csproj" Id="9f3a20d7-db76-4bd8-a868-0cdc38d92fc6" />
 </Solution>
